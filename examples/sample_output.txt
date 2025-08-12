@@ -1,0 +1,2 @@
+[+] XOR Instruction: 0x00401020 - XOR EAX, EAX
+[+] XOR Instruction: 0x00401025 - XOR ECX, EAX
